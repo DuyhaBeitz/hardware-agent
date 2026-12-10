@@ -1,0 +1,10 @@
+services:
+  hardware-agent:
+    build: .
+    container_name: hardware-agent
+    restart: unless-stopped
+    # Host networking is needed so the agent sees the server's real network
+    # interfaces. In the default bridge mode it would only see the container's
+    # own virtual interface. With host networking no "ports:" mapping is used;
+    # the agent listens directly on the host's port 8081.
+    network_mode: host

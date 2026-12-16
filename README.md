@@ -1,7 +1,7 @@
 # Hardware Agent
 
 HTTP-агент для сбора статистики аппаратных ресурсов серверов. Предназначен для использования в составе приложения [Activity Controller](https://github.com/DuyhaBeitz/activity-controller).
-
+![Screenshot](https://github.com/DuyhaBeitz/activity-controller/blob/main/assets/Screenshot_2026-12-17_01-35-35.png)
 Агент запускается непосредственно на отслеживаемом сервере, собирает информацию о состоянии аппаратных ресурсов и предоставляет её основному приложению через HTTP API.
 
 ## Технологии
